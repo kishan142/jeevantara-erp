@@ -1,0 +1,2 @@
+-- Initial normalized schema for Jeevantara ERP
+-- Generated from SQLAlchemy models in app/models/domain.py
